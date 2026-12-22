@@ -18,10 +18,6 @@ let user = {
   age: 26,
   bloodType: 'A',
   favorite: 'card',
-  // Q7追記
-  birthday: '2000-09-27',
-  sayHello: function() {console.log('Hello!');}  
-  // Q7 ここまで
 };
 
 console.log(user.age);
@@ -64,6 +60,10 @@ let sayWorld = function() {
 sayWorld();
 
 // Q7 メソッド
+user.birthday = '2000-09-27';
+user.sayHello = function() {
+  console.log('Hello！');
+};
 user.sayHello();
 
 // Q8 引数
@@ -92,7 +92,7 @@ calc.devide = function(x, y) {
 };
 calc.devide(15, 3);
 
-// Q9 帰り
+// Q9 返り値
 function remainder(x, y) {
   
   // 処理した結果を呼び出し元に返す
@@ -119,7 +119,7 @@ console.log(ranNum);
 
 // Q2-1 コールバック関数 別の関数に引数として渡され、その関数によって呼び出される関数のこと
 console.log(setTimeout ( function() {console.log("Q2-1⤵")}, 3000));
-// setTimeout(実行する関数, 待機時間)
+// setTimeout(実行する関数, 待機時間1000ミリ秒)
 setTimeout ( function() {console.log("Hello World!")}, 3000);
 
 // Q2-2 コールバック関数
@@ -148,7 +148,7 @@ let numbers = [];
 for (let i = 0; i < 100; i++) {
   numbers.push(i);
 }
-console.log(numbers);
+console.log(numbers); 
 
 // Q5 for × if 
 let mixed = [4, '2', 5, '8', '9', 0, 1];
